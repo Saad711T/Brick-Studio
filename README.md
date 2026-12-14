@@ -2,8 +2,7 @@
 
 ### Build anything you can imagine.
 
-A fully interactive 3D LEGO-style building sandbox, built entirely with
-Vanilla HTML, CSS, and JavaScript.
+A fully interactive 3D brick-building sandbox , built entirely with Vanilla HTML, CSS, and JavaScript.
 
 [Website](https://brickstudio-4rvqwe.cranl.net/)
 
