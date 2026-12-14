@@ -11,10 +11,16 @@ Vanilla HTML, CSS, and JavaScript.
 ![Dependencies](https://img.shields.io/badge/Dependencies-Zero-22c55e?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/Offline-Supported-8b5cf6?style=for-the-badge)
 
+### Preview
+
+![image](preview.png)
+
 #### Features
 - Full 360 rotation of camera
 - Interactive orientation cube
 - Dynamic lighting and shadows
+
+
 
 ## Disclaimer
 
