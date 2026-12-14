@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Studio</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><strong><svg width="37" height="37" viewBox="0 0 40 40"><path fill="#ed4034" d="M2 13L20 4 38 13V28L20 38 2 28Z"/><path fill="#ff6351" d="M2 13L20 4 38 13 20 23Z"/><path fill="#c22620" d="M20 23L38 13V28L20 38Z"/><g fill="#f24235" stroke="#fff" stroke-width=".95"><ellipse cx="12" cy="11" rx="4" ry="2.5"/><ellipse cx="20" cy="7" rx="4" ry="2.5"/><ellipse cx="28" cy="11" rx="4" ry="2.5"/><ellipse cx="20" cy="15" rx="4" ry="2.5"/></g></svg>Brick Studio</strong>
+<i></i><button id="rename"><span id="name">My First Build</span><span data-icon="edit"></span></button>
+<div class="space"></div><button id="undo" title="Undo (Ctrl Z)" data-icon="undo"></button><button id="redo" title="Redo (Ctrl Y)" data-icon="redo"></button><i></i><button id="files" title="Build options" data-icon="folder"></button><button id="export"><span data-icon="download"></span>Export</button></header>
+<main><canvas id="scene"></canvas>
+<div class="status"><span data-icon="box"></span><span id="count"></span></div>
+<nav class="panel" id="tools"></nav>
+<div id="camera"><canvas id="cube" width="200" height="200" title="Click a face to align view"></canvas><div class="panel stack"><button id="plus" title="Zoom in" data-icon="plus"></button><button id="minus" title="Zoom out" data-icon="minus"></button><hr><button id="fit" title="Fit build (F)" data-icon="fit"></button></div></div>
+<div id="toast"></div>
+</main>
+<footer><section class="panel library"><div id="tabs"></div><div id="parts"></div></section>
+<section class="panel colors"><div class="row"><b>Colors</b><div class="space"></div><button id="hex"></button><button id="sample" title="Pick from build (I)" data-icon="drop"></button></div><div id="palette"></div></section></footer>
+<div id="hints"><span data-icon="mouse"></span> Drag to orbit <em>•</em> Shift + drag to pan <em>•</em> Scroll to zoom</div>
+<button id="help" title="Controls">?</button>
+<dialog id="modal"></dialog><input type="file" id="upload" accept=".json" hidden>
+<script src="render.js"></script><script src="app.js"></script></body></html>
