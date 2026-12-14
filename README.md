@@ -11,7 +11,7 @@ Vanilla HTML, CSS, and JavaScript.
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Dependencies](https://img.shields.io/badge/Dependencies-Zero-22c55e?style=for-the-badge)
-![Offline](https://img.shields.io/badge/Offline-Supported-8b5cf6?style=for-the-badge)
+![Offline](https://img.shields.io/badge/Online-Supported-8b5cf6?style=for-the-badge)
 
 ### Preview
 
